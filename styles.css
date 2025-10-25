@@ -1,0 +1,439 @@
+/* RESET */
+*, html {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Icons", "Helvetica Neue", Arial, sans-serif;
+}
+
+body {
+    color: white;
+    line-height: 1;
+    font-size: 16px;
+    min-height: 100vh;
+    overflow-y: auto;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 80px;
+    background-color: rgb(31, 30, 30);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo, .search {
+    margin-top: 5px;
+}
+
+.search {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.search-toggle {
+    background: none;
+    border: none;
+    cursor: pointer;
+    fill: white;
+}
+
+li {
+    list-style: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 60px;
+    flex: 2;
+    justify-content: center;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.menu-toggle {
+    display: none;
+  }
+
+/* SEARCH BOX */
+.search-box {
+    display: none;
+    width: 100%;
+    border-radius: 5px;
+    border: none;
+    font-size: 1rem;
+    background-color: rgb(31, 30, 30);
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 1000;
+}
+
+.search-box.active {
+    display: inline-block;
+}
+
+.search-input {
+    background-color: transparent;
+    border-color: transparent;
+    color: white;
+    margin: 10px 40px;
+}
+
+/* CONTENTS */
+.content-wrapper {
+    max-width: 100%;
+}
+
+.content {
+    padding: 40px 0;
+    text-align: center;
+    margin-bottom: 15px;
+    background-color: black;
+    background-size: contain;
+    background-position: center center;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+.content:first-child {
+    padding-top: 100px;
+}
+
+.content.light {
+    background-color: #fff;
+    color: black;
+}
+
+/* BG IMAGE */
+
+#iphone {
+    background-image: url('https://www.apple.com/v/home/ci/images/heroes/iphone-17-pro/hero_iphone_17_pro__bknyzxfk2agi_medium_2x.jpg');
+    background-position-y: bottom;
+}
+
+#iphoneAir {
+    background-image: url('https://www.apple.com/v/home/ci/images/heroes/iphone-air/hero_iphone_air__0gxyavihpiqu_large.jpg');
+    background-size: 240%;
+}
+
+#mac {
+    background-image: url('https://www.apple.com/v/home/ci/images/heroes/macbook-pro-m5/hero_macbook_pro_m5_announce__i8r7suk8moqe_small.jpg');
+}
+
+#ipad {
+    background-image: url('https://www.apple.com/v/home/ci/images/heroes/ipad-pro/hero_ipad_pro_announce__v858qt6nn4im_small_2x.jpg');
+    background-size: 120%;
+}
+
+/* TEXT CONTENTS */
+
+.hero-title {
+    font-size: 3.2rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.sub-title {
+    font-size: 1.5rem;
+    margin: 10px;
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+/* BUTTONS */
+.cta {
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.cta-links {
+    padding: 10px 25px;
+    border-radius: 20px;
+    font-weight: 500;
+    font-size: 1rem;
+    margin: 10px 5px;
+    cursor: pointer;
+    border: none;
+}
+
+.primary-btn {
+    background-color: #0071e3;
+    color: white;
+}
+
+.primary-btn:hover {
+    background-color: #057ef6;
+}
+
+.secondary-btn {
+    background-color: transparent;
+    color: #0071e3;
+    border: 1px solid #0071e3;
+}
+
+.secondary-btn:hover {
+    background-color: #0071e3;
+    color: white;
+}
+
+/* FOOTER */
+
+.footer {
+    display: flex;
+    padding: 20px 50px;
+    gap: 30px;
+}
+
+.footer-links {
+    display: grid;
+    gap: 10px;
+}
+
+.navigate {
+    color: black;
+    font-weight: 600;
+}
+
+.footer-link {
+    text-decoration: none;
+    color: gray;
+}
+
+.footer-link:hover {
+    text-decoration: underline;
+}
+
+.copyright {
+    font-size: 0.9rem;
+    color: gray;
+    padding: 10px 50px;
+}
+
+/* RESPONSIVE MEDIA QUERY */
+
+/* MAX-WIDTH 768px */
+@media (max-width: 768px) {
+  .navbar {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 5px 20px;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    margin-top: 10px;
+    /* z-index: 1001; */
+  }
+
+  .nav-links.active {
+    display: grid;
+  }
+
+  .search {
+    order: 2;
+    flex: 1;
+    width: 100%;
+    justify-content: flex-start;
+    margin-left: 10px;
+  }
+
+  .logo {
+    order: 1;
+  }
+
+  .search-box {
+    display: block;
+    position: static;
+  }
+
+  .search-input {
+    margin: 10px 20px;
+  }
+
+  .content {
+    height: 80vh;
+  }
+
+  #iphone  {
+    background-image: url('https://www.apple.com/v/home/ci/images/heroes/iphone-17-pro/hero_iphone_17_pro__bknyzxfk2agi_small_2x.jpg');
+    background-size: 100%;
+    background-position-y: bottom;
+  }
+
+  #iphoneAir {
+    background-image: url('https://www.apple.com/v/home/ci/images/heroes/iphone-air/hero_iphone_air__0gxyavihpiqu_small_2x.jpg');
+  }
+
+  #iphoneAir, #mac, #ipad {
+    background-size: cover;
+  }
+
+  .hero-title {
+    font-size: 2.2rem;
+  }
+
+  .sub-title {
+    font-size: 1.2rem;
+    line-height: 0.9;
+  }
+
+  .cta-links {
+    padding: 8px 20px;
+    font-size: 0.9rem;
+  }
+
+  .footer {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .footer-links {
+    grid-template-columns: 1fr;
+  }
+
+  .copyright {
+    padding: 10px 20px;
+    text-align: center;
+  }
+
+  /* MENU TOGGLE */
+  .menu-toggle {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: white;
+    cursor: pointer;
+    display: block;
+    order: 3;
+    flex: 1;
+    justify-content: flex-end;
+    text-align: right;
+    margin-left: auto;
+  }
+
+  .navbar.active {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .search.active {
+    display: none;
+  }
+
+  .menu-toggle.active {
+    justify-content: flex-start;
+    text-align: left;
+    margin-left: 0;
+  }
+
+}
+
+/* MAX-WIDTH 1024px */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .navbar {
+    padding: 0 40px;
+  }
+
+  .nav-links {
+    gap: 40px;
+  }
+
+  .content {
+    height: 80vh;
+  }
+
+  #iphone {
+    background-image: url('https://www.apple.com/v/home/ci/images/heroes/iphone-17-pro/hero_iphone_17_pro__bknyzxfk2agi_mediumtall_2x.jpg');
+    background-size: cover;
+  }
+
+  #iphoneAir {
+    background-image: url('https://www.apple.com/v/home/ci/images/heroes/iphone-air/hero_iphone_air__0gxyavihpiqu_mediumtall_2x.jpg');
+    background-size: cover;
+  }
+
+  #ipad {
+    background-size: 120%;
+    background-position-y: bottom;
+  }
+
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .sub-title {
+    font-size: 1.2rem;
+  }
+
+  .cta-links {
+    padding: 9px 22px;
+    font-size: 1rem;
+  }
+
+  .footer {
+    padding: 20px 30px;
+  }
+
+  .copyright {
+    padding: 10px 30px;
+  }
+}
+
+/* MIN WIDTH 1440px */
+
+@media (min-width: 1440px) {
+  .navbar {
+    padding: 0 120px;
+  }
+
+  .nav-links {
+    gap: 80px;
+  }
+
+  .content {
+    height: 70vh;
+  }
+
+  .hero-title {
+    font-size: 3.5rem;
+  }
+
+  .sub-title {
+    font-size: 1.6rem;
+  }
+
+  .cta-links {
+    padding: 12px 30px;
+    font-size: 1.1rem;
+  }
+
+  .footer {
+    padding: 30px 100px;
+  }
+
+  .copyright {
+    padding: 10px 100px;
+  }
+}

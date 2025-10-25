@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apple</title>
+    
+    <!-- LINK LOGO -->
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <!-- <link href="//www.apple.com/images/branding/searchlogo/ico/favicon.ico" rel="icon"> -->
+
+    <!-- FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav class="navbar" aria-label="main site navigation">
+        <div class="logo">
+            <a href="#">
+                <span class="globalnav-image-regular globalnav-link-image"><svg height="44" viewBox="0 0 14 44" width="14" xmlns="http://www.w3.org/2000/svg" fill="white"><path d="m13.0729 17.6825a3.61 3.61 0 0 0 -1.7248 3.0365 3.5132 3.5132 0 0 0 2.1379 3.2223 8.394 8.394 0 0 1 -1.0948 2.2618c-.6816.9812-1.3943 1.9623-2.4787 1.9623s-1.3633-.63-2.613-.63c-1.2187 0-1.6525.6507-2.644.6507s-1.6834-.9089-2.4787-2.0243a9.7842 9.7842 0 0 1 -1.6628-5.2776c0-3.0984 2.014-4.7405 3.9969-4.7405 1.0535 0 1.9314.6919 2.5924.6919.63 0 1.6112-.7333 2.8092-.7333a3.7579 3.7579 0 0 1 3.1604 1.5802zm-3.7284-2.8918a3.5615 3.5615 0 0 0 .8469-2.22 1.5353 1.5353 0 0 0 -.031-.32 3.5686 3.5686 0 0 0 -2.3445 1.2084 3.4629 3.4629 0 0 0 -.8779 2.1585 1.419 1.419 0 0 0 .031.2892 1.19 1.19 0 0 0 .2169.0207 3.0935 3.0935 0 0 0 2.1586-1.1368z"></path></svg></span>
+            </a>
+        </div>
+        
+        <button class="menu-toggle" aria-label="Toggle navigation">
+        ☰
+        </button>
+        
+        <ul class="nav-links">
+            <li>
+                <a href="#iphone" class="nav-link">iPhone</a>
+            </li>
+            <li>
+                <a href="#iphoneAir" class="nav-link">iPhone Air</a>
+            </li>
+            <li>
+                <a href="#mac" class="nav-link">Mac</a>
+            </li>
+            <li>
+                <a href="#ipad" class="nav-link">iPad</a>
+            </li>
+        </ul>
+
+        <div class="search">
+            
+            <button id="search-toggle" class="search-toggle" aria-label="Toggle search box"> 
+                <span class="icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5s4.5 2.01 4.5 4.5S11.99 14 9.5 14z"/></svg>
+                </span>
+                
+            </button>
+
+            <div class="search-box" id="search-box">
+                
+                <input type="text" class="search-input" placeholder="Search Apple.com">
+                <!-- <input type="text" id="search-box" class="search-box" placeholder="Search Apple.com"> -->
+            </div>
+        </div>
+
+        
+    </nav>
+
+    <main class="content-wrapper">
+        <section id="iphone" class="content">
+            <h2 class="hero-title">iPhone 17 Pro</h2>
+            <p class="sub-title">All out Pro.</p>
+            <div class="cta">
+                <button class="cta-links primary-btn">Learn More</button>
+                <button class="cta-links secondary-btn">Buy</button>
+            </div>
+        </section>
+        <section id="iphoneAir" class="content light">
+            <h2 class="hero-title">iPhone Air</h2>
+            <p class="sub-title">The thinnest iPhone ever.</p>
+            <p class="sub-title">With the power of pro inside.</p>            
+            <div class="cta">
+                <button class="cta-links primary-btn">Learn More</button>
+                <button class="cta-links secondary-btn">Buy</button>
+            </div>
+        </section>
+        <section id="mac" class="content">
+            <h2 class="hero-title">MacBook Pro 14"</h2>
+            <p class="sub-title">Supercharged by M5.</p>
+
+            <div class="cta">
+                <button class="cta-links primary-btn">Learn More</button>
+                <button class="cta-links secondary-btn">Buy</button>
+            </div>
+        </section>
+        <section id="ipad" class="content">
+            <h2 class="hero-title">iPad Pro</h2>
+            <p class="sub-title">Advanced AI performance </p>
+            <p class="sub-title">and game-changing capabilities.</p>
+            <div class="cta">
+                <button class="cta-links primary-btn">Learn More</button>
+                <button class="cta-links secondary-btn">Buy</button>
+            </div>
+        </section>
+        
+    </main>
+
+    <footer class="footer">
+        <ul class="footer-links">
+            <p class="navigate">Shop and Learn</p>
+            <li>
+                <a href="#iphone" class="footer-link">iPhone</a>
+            </li>
+            <li>
+                <a href="#iphoneAir" class="footer-link">iPhone Air</a>
+            </li>
+            <li>
+                <a href="#mac" class="footer-link">Mac</a>
+            </li>
+            <li>
+                <a href="#ipad" class="footer-link">iPad</a>
+            </li>
+        </ul>
+        <ul class="footer-links">
+            <p class="navigate">About Apple</p>
+            <li>
+                <a href="#" class="footer-link">Newsroom</a>
+            </li>
+            <li>
+                <a href="#" class="footer-link">Events</a>
+            </li>
+            <li>
+                <a href="#" class="footer-link">Contact Apple</a>
+            </li>
+        </ul>
+
+    </footer>
+    
+    <p class="copyright">
+        Copyright © 2025 Apple Inc. by Ness All rights reserved.
+    </p>
+
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
