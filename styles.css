@@ -57,6 +57,11 @@ li {
 .nav-link {
     text-decoration: none;
     color: inherit;
+    opacity: 80%;
+}
+
+.nav-link:hover {
+    opacity: 100%;
 }
 
 .menu-toggle {
@@ -94,7 +99,7 @@ li {
 }
 
 .content {
-    padding: 40px 0;
+    padding: 90px 0;
     text-align: center;
     margin-bottom: 15px;
     background-color: black;
@@ -220,6 +225,8 @@ li {
 
 /* RESPONSIVE MEDIA QUERY */
 
+
+
 /* MAX-WIDTH 768px */
 @media (max-width: 768px) {
   .navbar {
@@ -234,7 +241,6 @@ li {
     gap: 20px;
     width: 100%;
     margin-top: 10px;
-    /* z-index: 1001; */
   }
 
   .nav-links.active {
@@ -263,12 +269,13 @@ li {
   }
 
   .content {
-    height: 80vh;
+    height: 90vh;
+    padding: 80px 0;
   }
 
   #iphone  {
     background-image: url('https://www.apple.com/v/home/ci/images/heroes/iphone-17-pro/hero_iphone_17_pro__bknyzxfk2agi_small_2x.jpg');
-    background-size: 100%;
+    background-size: 190%;
     background-position-y: bottom;
   }
 

@@ -1,114 +1,47 @@
-@media (max-width: 768px) {
-  .navbar {
-    display: flex;
-    flex-wrap: wrap;
-    padding: 5px 20px;
-  }
+# Apple Page Clone
 
-  .nav-links {
-    display: none;
-    flex-direction: column;
-    gap: 20px;
-    width: 100%;
-    margin-top: 10px;
-    /* z-index: 1001; */
-  }
+A responsive front-end clone of the Apple homepage, built using HTML, CSS and JavaScript. This project is part of my web development practice, focusing on layout structure, semantic HTML, styling techniques and interactivity.
 
-  .nav-links.active {
-    display: grid;
-  }
+## ✨ Features
 
-  .search {
-    order: 2;
-    flex: 1;
-    width: 100%;
-    justify-content: flex-start;
-    margin-left: 10px;
-  }
+- Clean and minimal design cloned by Apple.com homepage
+- Responsive layout for desktop and mobile
+- Semantic HTML structure with accessibility considerations
+- interactivity for menu icon (on Mobile) and search icon
+- Organized file structure for easy navigation
 
-  .logo {
-    order: 1;
-  }
+## 📁 Folder Structure
+ReadMe.tex
+index.html
+styles.css
+script.js
+favicon.svg
 
-  .search-box {
-    display: block;
-    position: static;
-  }
+## 🚀 How to Use
 
-  .search-input {
-    margin: 10px 20px;
-  }
+1. Clone the repo:
+2. Open `index.html` in your browser
+3. Customize or extend the layout as needed
 
-  .content {
-    height: 80vh;
-  }
+## 🛠️ Technologies Used
 
-  #iphone  {
-    background-image: url('https://www.apple.com/v/home/ci/images/heroes/iphone-17-pro/hero_iphone_17_pro__bknyzxfk2agi_small_2x.jpg');
-    background-size: 100%;
-    background-position-y: bottom;
-  }
+- HTML5
+- CSS3
+- JavaScript
+- Git & GitHub
 
-  #iphoneAir {
-    background-image: url('https://www.apple.com/v/home/ci/images/heroes/iphone-air/hero_iphone_air__0gxyavihpiqu_small_2x.jpg');
-  }
+## 📚 Learning Goals
 
-  #iphoneAir, #mac, #ipad {
-    background-size: cover;
-  }
+This project helped me practice:
+- Semantic HTML tags (`<main>`, `<navbar>`, `<section>`, `<footer>`)
+- CSS layout techniques (Flexbox, background-image, responsive design)
+- Simple interactivity using JavaScript
+- Git CLI workflows and pushing to GitHub
 
-  .hero-title {
-    font-size: 2.2rem;
-  }
+## 📌 Status
 
-  .sub-title {
-    font-size: 1.2rem;
-    line-height: 0.9;
-  }
+✅ First version complete  
 
-  .cta-links {
-    padding: 8px 20px;
-    font-size: 0.9rem;
-  }
+## 📄 License
 
-  .footer {
-    flex-direction: column;
-    padding: 20px;
-  }
-
-  .footer-links {
-    grid-template-columns: 1fr;
-  }
-
-  .copyright {
-    padding: 10px 20px;
-    text-align: center;
-  }
-
-  /* MENU TOGGLE */
-  .menu-toggle {
-    background: none;
-    border: none;
-    font-size: 1.5rem;
-    color: white;
-    cursor: pointer;
-    display: block;
-    order: 3;
-    flex: 1;
-    justify-content: flex-end;
-    text-align: right;
-    margin-left: auto;
-  }
-
-  .nav-links {
-    display: none;
-    flex-direction: column;
-    width: 100%;
-    margin-top: 10px;
-  }
-
-  .nav-links.active {
-    display: flex;
-  }
-}
-
+This project is licensed under the [MIT License](LICENSE).
